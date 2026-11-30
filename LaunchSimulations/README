@@ -1,4 +1,3 @@
-
 Noviembre de 2026
 
 
@@ -27,30 +26,42 @@ doFullSim inputs/inp03/Au/inp03.inp xula2
 doFullSim inputs/inp03/Au_NoCap/inp03.inp xula2
 
 
-mkdir -p outputs/out04/{Empty,Empty_NoCap,Er167,Er167_NoCap,Au,Au_NoCap}
+
+
+mkdir -p outputs/out04/{Empty,Empty_NoCap,Empty_NoCap_NoInelas,Er167,Er167_NoCap,Er167_NoCap_NoInelas,Au,Au_NoCap,Au_NoCap_NoInelas}
 mkdir -p outputs/out04
+
 doFullSim inputs/inp04/Empty/inp04.inp xula2
 doFullSim inputs/inp04/Empty_NoCap/inp04.inp xula2
+doFullSim inputs/inp04/Empty_NoCap_NoInelas/inp04.inp xula2
 doFullSim inputs/inp04/Er167/inp04.inp xula2
 doFullSim inputs/inp04/Er167_NoCap/inp04.inp xula2
+doFullSim inputs/inp04/Er167_NoCap_NoInelas/inp04.inp xula2
 doFullSim inputs/inp04/Au/inp04.inp xula2
-doFullSim inputs/inp04/Au_NoCap/inp04.inp xula2 
+doFullSim inputs/inp04/Au_NoCap/inp04.inp xula2
+doFullSim inputs/inp04/Au_NoCap_NoInelas/inp04.inp xula2
 
 
 
 doFullSim inputs/inp04/Empty/inp04_1e8.inp xula2
 doFullSim inputs/inp04/Empty_NoCap/inp04_1e8.inp xula2
+doFullSim inputs/inp04/Empty_NoCap_NoInelas/inp04_1e8.inp xula2
 doFullSim inputs/inp04/Er167/inp04_1e8.inp xula2
 doFullSim inputs/inp04/Er167_NoCap/inp04_1e8.inp xula1
+doFullSim inputs/inp04/Er167_NoCap_NoInelas/inp04_1e8.inp xula1
 doFullSim inputs/inp04/Au/inp04_1e8.inp xula1
 doFullSim inputs/inp04/Au_NoCap/inp04_1e8.inp xula1
+doFullSim inputs/inp04/Au_NoCap_NoInelas/inp04_1e8.inp xula1
 
 doFullSim inputs/inp04/Empty/inp04_1e7.inp xula2
 doFullSim inputs/inp04/Empty_NoCap/inp04_1e7.inp xula2
+doFullSim inputs/inp04/Empty_NoCap_NoInelas/inp04_1e7.inp xula2
 doFullSim inputs/inp04/Er167/inp04_1e7.inp xula2
 doFullSim inputs/inp04/Er167_NoCap/inp04_1e7.inp xula2
+doFullSim inputs/inp04/Er167_NoCap_NoInelas/inp04_1e7.inp xula2
 doFullSim inputs/inp04/Au/inp04_1e7.inp xula2
 doFullSim inputs/inp04/Au_NoCap/inp04_1e7.inp xula2
+doFullSim inputs/inp04/Au_NoCap_NoInelas/inp04_1e7.inp xula2
 
 
 
