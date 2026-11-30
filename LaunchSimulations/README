@@ -74,6 +74,10 @@ doFullSim inputs/inp04/Au_NoCap_NoInelas/inp04_1e7.inp xula2
 
 
 Para los in-beam gamma rays:
+
+mkdir -p outputs/GR04
+mkdir -p outputs/GR04/{Empty,Er167,Au}
+
 LaunchJobs_Ene02 inputs/GR04/Au/Inp_GR01_1e8.inp 100 0 1
 LaunchJobs_Ene02 inputs/GR04/Au/Inp_GR01_1e8.inp 100 1 2
 LaunchJobs_Ene02 inputs/GR04/Au/Inp_GR01_1e8.inp 100 2 3
