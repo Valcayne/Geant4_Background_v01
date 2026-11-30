@@ -1,4 +1,3 @@
-
 11/26 Victor
 
 
@@ -157,7 +156,7 @@ Notas:
   + Cambio lo de la física para que se pueda meter cualquiera de las de "por defecto": QGSP_BIC_HP, QGSP_BERT_HP, QGSP_INCLXX_HP, FTFP_BERT_HP, FTFP_INCLXX_HP, Shielding ...
   + PhysicsListOpt1: si 0, normal; si 1, se desactiva el RadDecay de la muestra; si 2, se desactiva el RadDecay en todos los volúmenes.
   + PhysicsListOpt2: si 0, normal; si 1, fuera Doppler.
-  + PhysicsListOpt3: si 0, normal; si 1, kill nCapture secondaries in the logic_target.
+  + PhysicsListOpt3: si 0, normal; si 1, kill nCapture secondaries in the logic_target; si 2, además kill neutronInelastic secondaries in la logic_target.
   + PrintNeutronHistory: si !=1, nada; si =1, la saca por pantalla.
   + CreateH1:
     - 0 --> no

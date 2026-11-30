@@ -291,12 +291,12 @@ G4VSensitiveDetector.hh
 ../include/G4VSensitiveDetector.hh
 
 ../include/C6D6StackingAction.hh
+C6D6InputManager.hh
+../include/C6D6InputManager.hh
 G4UserStackingAction.hh
 ../include/G4UserStackingAction.hh
 globals.hh
 ../include/globals.hh
-C6D6InputManager.hh
-../include/C6D6InputManager.hh
 
 ../include/C6D6TrackingAction.hh
 G4UserTrackingAction.hh
@@ -389,12 +389,12 @@ G4IonTable.hh
 /home/victor93/CmExperimentFolder/2021_Comissioning/Geant4Capture/Geant4_Background_v01/C6D6-2026-v02/src/C6D6StackingAction.cc
 C6D6StackingAction.hh
 /home/victor93/CmExperimentFolder/2021_Comissioning/Geant4Capture/Geant4_Background_v01/C6D6-2026-v02/src/C6D6StackingAction.hh
+G4HadronicProcessType.hh
+/home/victor93/CmExperimentFolder/2021_Comissioning/Geant4Capture/Geant4_Background_v01/C6D6-2026-v02/src/G4HadronicProcessType.hh
 G4Track.hh
 /home/victor93/CmExperimentFolder/2021_Comissioning/Geant4Capture/Geant4_Background_v01/C6D6-2026-v02/src/G4Track.hh
 G4VProcess.hh
 /home/victor93/CmExperimentFolder/2021_Comissioning/Geant4Capture/Geant4_Background_v01/C6D6-2026-v02/src/G4VProcess.hh
-G4HadronicProcessType.hh
-/home/victor93/CmExperimentFolder/2021_Comissioning/Geant4Capture/Geant4_Background_v01/C6D6-2026-v02/src/G4HadronicProcessType.hh
 
 /home/victor93/CmExperimentFolder/2021_Comissioning/Geant4Capture/Geant4_Background_v01/C6D6-2026-v02/src/C6D6TrackingAction.cc
 C6D6TrackingAction.hh
