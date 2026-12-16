@@ -95,56 +95,56 @@ Para los in-beam gamma rays:
 mkdir -p outputs/GR04
 mkdir -p outputs/GR04/{Empty,Er167,Au,Au_13_100}
 
-LaunchJobs_Ene02 inputs/GR04/Au_13_100/Inp_GR01_1e8.inp 100 0 1
-LaunchJobs_Ene02 inputs/GR04/Au_13_100/Inp_GR01_1e8.inp 100 1 2
-LaunchJobs_Ene02 inputs/GR04/Au_13_100/Inp_GR01_1e8.inp 100 2 3
-LaunchJobs_Ene02 inputs/GR04/Au_13_100/Inp_GR01_1e8.inp 100 3 4
-LaunchJobs_Ene02 inputs/GR04/Au_13_100/Inp_GR01_1e8.inp 100 4 5
-LaunchJobs_Ene02 inputs/GR04/Au_13_100/Inp_GR01_1e8.inp 100 5 6
-LaunchJobs_Ene02 inputs/GR04/Au_13_100/Inp_GR01_1e8.inp 100 6 7
-LaunchJobs_Ene02 inputs/GR04/Au_13_100/Inp_GR01_1e8.inp 100 7 8
-LaunchJobs_Ene02 inputs/GR04/Au_13_100/Inp_GR01_1e8.inp 100 8 9
-LaunchJobs_Ene02 inputs/GR04/Au_13_100/Inp_GR01_1e8.inp 100 9 10
+LaunchJobs_Ene02 inputs/GR04/Au_13_100/Inp_GR04_1e8.inp 100 0 1
+LaunchJobs_Ene02 inputs/GR04/Au_13_100/Inp_GR04_1e8.inp 100 1 2
+LaunchJobs_Ene02 inputs/GR04/Au_13_100/Inp_GR04_1e8.inp 100 2 3
+LaunchJobs_Ene02 inputs/GR04/Au_13_100/Inp_GR04_1e8.inp 100 3 4
+LaunchJobs_Ene02 inputs/GR04/Au_13_100/Inp_GR04_1e8.inp 100 4 5
+LaunchJobs_Ene02 inputs/GR04/Au_13_100/Inp_GR04_1e8.inp 100 5 6
+LaunchJobs_Ene02 inputs/GR04/Au_13_100/Inp_GR04_1e8.inp 100 6 7
+LaunchJobs_Ene02 inputs/GR04/Au_13_100/Inp_GR04_1e8.inp 100 7 8
+LaunchJobs_Ene02 inputs/GR04/Au_13_100/Inp_GR04_1e8.inp 100 8 9
+LaunchJobs_Ene02 inputs/GR04/Au_13_100/Inp_GR04_1e8.inp 100 9 10
 
 
 
 
-LaunchJobs_Ene02 inputs/GR04/Au/Inp_GR01_1e8.inp 100 0 1
-LaunchJobs_Ene02 inputs/GR04/Au/Inp_GR01_1e8.inp 100 1 2
-LaunchJobs_Ene02 inputs/GR04/Au/Inp_GR01_1e8.inp 100 2 3
-LaunchJobs_Ene02 inputs/GR04/Au/Inp_GR01_1e8.inp 100 3 4
-LaunchJobs_Ene02 inputs/GR04/Au/Inp_GR01_1e8.inp 100 4 5
-LaunchJobs_Ene02 inputs/GR04/Au/Inp_GR01_1e8.inp 100 5 6
-LaunchJobs_Ene02 inputs/GR04/Au/Inp_GR01_1e8.inp 100 6 7
-LaunchJobs_Ene02 inputs/GR04/Au/Inp_GR01_1e8.inp 100 7 8
-LaunchJobs_Ene02 inputs/GR04/Au/Inp_GR01_1e8.inp 100 8 9
-LaunchJobs_Ene02 inputs/GR04/Au/Inp_GR01_1e8.inp 100 9 10
+LaunchJobs_Ene02 inputs/GR04/Au/Inp_GR04_1e8.inp 100 0 1
+LaunchJobs_Ene02 inputs/GR04/Au/Inp_GR04_1e8.inp 100 1 2
+LaunchJobs_Ene02 inputs/GR04/Au/Inp_GR04_1e8.inp 100 2 3
+LaunchJobs_Ene02 inputs/GR04/Au/Inp_GR04_1e8.inp 100 3 4
+LaunchJobs_Ene02 inputs/GR04/Au/Inp_GR04_1e8.inp 100 4 5
+LaunchJobs_Ene02 inputs/GR04/Au/Inp_GR04_1e8.inp 100 5 6
+LaunchJobs_Ene02 inputs/GR04/Au/Inp_GR04_1e8.inp 100 6 7
+LaunchJobs_Ene02 inputs/GR04/Au/Inp_GR04_1e8.inp 100 7 8
+LaunchJobs_Ene02 inputs/GR04/Au/Inp_GR04_1e8.inp 100 8 9
+LaunchJobs_Ene02 inputs/GR04/Au/Inp_GR04_1e8.inp 100 9 10
 
 
-LaunchJobs_Ene02 inputs/GR04/Er167/Inp_GR01_1e8.inp 100 0 1
-LaunchJobs_Ene02 inputs/GR04/Er167/Inp_GR01_1e8.inp 100 1 2
-LaunchJobs_Ene02 inputs/GR04/Er167/Inp_GR01_1e8.inp 100 2 3
-LaunchJobs_Ene02 inputs/GR04/Er167/Inp_GR01_1e8.inp 100 3 4
-LaunchJobs_Ene02 inputs/GR04/Er167/Inp_GR01_1e8.inp 100 4 5
-LaunchJobs_Ene02 inputs/GR04/Er167/Inp_GR01_1e8.inp 100 5 6
-LaunchJobs_Ene02 inputs/GR04/Er167/Inp_GR01_1e8.inp 100 6 7
-LaunchJobs_Ene02 inputs/GR04/Er167/Inp_GR01_1e8.inp 100 7 8
-LaunchJobs_Ene02 inputs/GR04/Er167/Inp_GR01_1e8.inp 100 8 9
-LaunchJobs_Ene02 inputs/GR04/Er167/Inp_GR01_1e8.inp 100 9 10
+LaunchJobs_Ene02 inputs/GR04/Er167/Inp_GR04_1e8.inp 100 0 1
+LaunchJobs_Ene02 inputs/GR04/Er167/Inp_GR04_1e8.inp 100 1 2
+LaunchJobs_Ene02 inputs/GR04/Er167/Inp_GR04_1e8.inp 100 2 3
+LaunchJobs_Ene02 inputs/GR04/Er167/Inp_GR04_1e8.inp 100 3 4
+LaunchJobs_Ene02 inputs/GR04/Er167/Inp_GR04_1e8.inp 100 4 5
+LaunchJobs_Ene02 inputs/GR04/Er167/Inp_GR04_1e8.inp 100 5 6
+LaunchJobs_Ene02 inputs/GR04/Er167/Inp_GR04_1e8.inp 100 6 7
+LaunchJobs_Ene02 inputs/GR04/Er167/Inp_GR04_1e8.inp 100 7 8
+LaunchJobs_Ene02 inputs/GR04/Er167/Inp_GR04_1e8.inp 100 8 9
+LaunchJobs_Ene02 inputs/GR04/Er167/Inp_GR04_1e8.inp 100 9 10
 
 
 
 
-LaunchJobs_Ene02 inputs/GR04/Empty/Inp_GR01_1e8.inp 100 0 1
-LaunchJobs_Ene02 inputs/GR04/Empty/Inp_GR01_1e8.inp 100 1 2
-LaunchJobs_Ene02 inputs/GR04/Empty/Inp_GR01_1e8.inp 100 2 3
-LaunchJobs_Ene02 inputs/GR04/Empty/Inp_GR01_1e8.inp 100 3 4
-LaunchJobs_Ene02 inputs/GR04/Empty/Inp_GR01_1e8.inp 100 4 5
-LaunchJobs_Ene02 inputs/GR04/Empty/Inp_GR01_1e8.inp 100 5 6
-LaunchJobs_Ene02 inputs/GR04/Empty/Inp_GR01_1e8.inp 100 6 7
-LaunchJobs_Ene02 inputs/GR04/Empty/Inp_GR01_1e8.inp 100 7 8
-LaunchJobs_Ene02 inputs/GR04/Empty/Inp_GR01_1e8.inp 100 8 9
-LaunchJobs_Ene02 inputs/GR04/Empty/Inp_GR01_1e8.inp 100 9 10
+LaunchJobs_Ene02 inputs/GR04/Empty/Inp_GR04_1e8.inp 100 0 1
+LaunchJobs_Ene02 inputs/GR04/Empty/Inp_GR04_1e8.inp 100 1 2
+LaunchJobs_Ene02 inputs/GR04/Empty/Inp_GR04_1e8.inp 100 2 3
+LaunchJobs_Ene02 inputs/GR04/Empty/Inp_GR04_1e8.inp 100 3 4
+LaunchJobs_Ene02 inputs/GR04/Empty/Inp_GR04_1e8.inp 100 4 5
+LaunchJobs_Ene02 inputs/GR04/Empty/Inp_GR04_1e8.inp 100 5 6
+LaunchJobs_Ene02 inputs/GR04/Empty/Inp_GR04_1e8.inp 100 6 7
+LaunchJobs_Ene02 inputs/GR04/Empty/Inp_GR04_1e8.inp 100 7 8
+LaunchJobs_Ene02 inputs/GR04/Empty/Inp_GR04_1e8.inp 100 8 9
+LaunchJobs_Ene02 inputs/GR04/Empty/Inp_GR04_1e8.inp 100 9 10
 
 
 
