@@ -1142,6 +1142,12 @@ void C6D6DetectorConstruction::ConstructTarget_Er(G4LogicalVolume* mother,
   G4Tubs* target = new G4Tubs(name, 0, target_diameter / 2,
                               target_thickness / 2, 0, 360 * deg);
   logic_target = new G4LogicalVolume(target, material, name);
+  G4cout << "Target " << name << " (" << material->GetName()
+         << "): diameter = " << target_diameter / mm
+         << " mm, thickness = " << target_thickness / um
+         << " um, density = " << material->GetDensity() / (g / cm3)
+         << " g/cm3, mass = " << logic_target->GetMass() / mg << " mg"
+         << G4endl;
   new G4PVPlacement(0, G4ThreeVector(0, 0, 0), logic_target, name, mother,
                     false, 0, flagOverlaps);
   logic_target->SetVisAttributes(new G4VisAttributes(G4Colour::Red()));
